@@ -1,0 +1,17 @@
+{
+  "experiment": "NRPX semantic retrieval and sample agreement v1",
+  "dataset_sha256": "3d84d1e16a3e2a45fa64367607b4ab2e7f188dd108cb91e7a614be5c3c7ed1ae",
+  "scored_sha256": "0c762f888819709171e2feedbdb7e07a198d7816ddb7bc0fbfd90468b31a0842",
+  "prior_result_sha256": "3544e8069c5db223c317e37db593000c62dc067ac94409eaa877baad04ac9e4b",
+  "prior_predictions_sha256": "235b420e260c5b04916f910203a0c8eb3ae47961d87236fd0e746e8a2ab894e3",
+  "generator": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "samples_per_record": 2,
+  "sampling_temperature": 0.75,
+  "max_new_tokens": 128,
+  "seed_rule": "100000 + source_index * 2 + sample_number",
+  "history_retrieval_temperature": 0.1,
+  "bootstrap_seed": 20261218,
+  "outcome": "saved Qwen3-Embedding-8B cosine similarity",
+  "comparison": "same previously viewed 200-record test split; exploratory"
+}
