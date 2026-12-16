@@ -12,7 +12,7 @@ Which confidence signal or baseline would this test?
 
 ## Data and prediction point
 
-Which dataset and records would be used? What information is available after the model reply but before the authentic reply is revealed?
+Which dataset and records would be used? What information is available when the estimate is made, and what is reserved for evaluation?
 
 ## Method and comparison
 

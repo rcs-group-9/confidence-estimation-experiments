@@ -7,7 +7,7 @@
 
 ## Question
 
-What is being tested, and why is this signal available before the authentic reply is revealed?
+What is being tested? Why is the proposed estimate available at the stated prediction point?
 
 ## Data and split
 
@@ -18,7 +18,7 @@ What is being tested, and why is this signal available before the authentic repl
 
 ## Prediction-time inputs
 
-List every field available when the score is assigned. State explicitly where the authentic reply enters the evaluation and how leakage was prevented.
+List every field available when the score is assigned. State which information becomes available only for evaluation and how leakage was prevented.
 
 ## Method and baselines
 
@@ -26,7 +26,7 @@ Define the score or trained model, input features, labels, parameters, model ver
 
 ## Outcome and evaluation
 
-Specify the embedding model and similarity metric, or another outcome if used. Describe ranking, calibration, paired comparison, and uncertainty calculations as appropriate. Identify exploratory and held-out analyses.
+Specify the outcome and evaluation metric. Describe ranking, calibration, paired comparison, and uncertainty calculations where applicable. Identify exploratory and held-out analyses.
 
 ## Results
 
