@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "manifest": {
+    "experiment": "English retrieval transfer v1",
+    "english_dataset_sha256": "fe2b169b6551d406b6c2a02e1209a5d331402c1a45450b44460713912d76774e",
+    "english_scored_sha256": "c8dbe7b64c5b442b8be1a76421899c4114bc2950ed43b7bd6a897878916b88f8",
+    "nrpx_dataset_sha256": "3d84d1e16a3e2a45fa64367607b4ab2e7f188dd108cb91e7a614be5c3c7ed1ae",
+    "nrpx_scored_sha256": "0c762f888819709171e2feedbdb7e07a198d7816ddb7bc0fbfd90468b31a0842",
+    "nrpx_signals_result_sha256": "3544e8069c5db223c317e37db593000c62dc067ac94409eaa877baad04ac9e4b",
+    "nrpx_signals_predictions_sha256": "235b420e260c5b04916f910203a0c8eb3ae47961d87236fd0e746e8a2ab894e3",
+    "retrieval_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "retrieval_history_policy": "latest 3 post-reply pairs",
+    "retrieval_softmax_temperature": 0.1,
+    "length_control": "NRP-X ridge model on two word counts, transferred unchanged",
+    "bootstrap_seed": 20261219,
+    "bootstrap_resamples": 3000,
+    "outcome": "saved Qwen3-Embedding-8B cosine similarity"
+  },
+  "n": 650,
+  "comparison": {
+    "verbalized": {
+      "spearman_rho": 0.10560854649472742,
+      "top_fifth_mean_similarity": 0.6061146190533271,
+      "top_minus_bottom_fifth_similarity": 0.03628208706012137
+    },
+    "nrpx_length_control": {
+      "spearman_rho": 0.3440872339553089,
+      "top_fifth_mean_similarity": 0.6803626684042123,
+      "top_minus_bottom_fifth_similarity": 0.12955236457861385
+    },
+    "history_retrieval": {
+      "spearman_rho": 0.36285968815219777,
+      "top_fifth_mean_similarity": 0.6690828050558384,
+      "top_minus_bottom_fifth_similarity": 0.128790197464136
+    }
+  },
+  "paired_bootstrap_retrieval_minus_length": {
+    "point": 0.018772454196888888,
+    "interval_95": [
+      -0.060091901235731354,
+      0.09320976754928995
+    ]
+  },
+  "decision_rule": "Seek a positive paired interval and a higher top-fifth mean than the transferred NRP-X length control; otherwise do not claim incremental value.",
+  "limits": [
+    "English outcomes were previously viewed for verbalized confidence.",
+    "The score uses the latest three history pairs even when more are available.",
+    "One recorded human reply and saved Qwen cosine are the evaluation target.",
+    "User-level generalization cannot be tested because user IDs are unavailable."
+  ]
+}
