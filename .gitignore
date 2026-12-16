@@ -1,0 +1,32 @@
+# Local environments and caches
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Local data and large generated artifacts
+data/
+datasets/
+checkpoints/
+weights/
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Build and editor files
+build/
+dist/
+.idea/
+.vscode/
