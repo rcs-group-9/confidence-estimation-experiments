@@ -2,22 +2,27 @@
 
 Research Case Studies, Group 9 · Universität Trier · WS 2026/27
 
-## Research question
+An LLM can write a convincing response. At that point, the response we want to compare it with may still be unknown. Can the model, or a method built around it, estimate how well its response will hold up once that reference is available?
 
-The project studies how to estimate confidence in LLM-generated responses. One central question is whether a score assigned after a response is generated can anticipate how well it agrees with a reference response that is revealed later. Each experiment defines what information is available when the score is assigned, what outcome is being predicted, and how the estimate is evaluated.
+This repository brings together the project's experiments on confidence estimation for LLM-generated responses. The question is shared; the datasets, methods, and code can differ. Each experiment records what information was available when its estimate was made, what it tried to predict, and how the estimate was evaluated.
 
-## What this repository maintains
+## The research setup
 
-This repository collects code, method descriptions, and results from the project's experiments. Each experiment can use its own dataset, models, notebooks, dependencies, and evaluation procedure. Contributors do not need to fit their work into a common codebase. The documentation for each experiment should make its setup and findings understandable on their own.
+In a typical experiment, the model produces a response, a confidence estimate is assigned, and the reference response is revealed afterward for evaluation. The estimate must be based on information available at the time it is made. Each experiment defines its own outcome and metric, so a confidence score should be read in the context of that experiment.
 
-Each study lives in `experiments/<experiment-name>/` and documents its data, method, baseline, split, evaluation, results, limitations, and run instructions. The [experiment guide](experiments/README.md) defines the minimum record. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to add a study or improve an existing one.
+## Finding your way around
 
-The repository overview does not list methods or results. Those belong in the relevant experiment folders, alongside the code and evidence that produced them. An experiment that has not been run should be marked as planned or in progress.
+| Location | What it contains |
+| --- | --- |
+| [`experiments/`](experiments/README.md) | Where independent studies and their code, environments, and results belong. |
+| [Experiment README template](docs/experiment-readme-template.md) | The information to record when adding a study. |
+| [Reproducibility guide](docs/reproducibility.md) | How to document data, splits, versions, run order, and reported outputs. |
+| [Contributing guide](CONTRIBUTING.md) | Repository access, branches, pull requests, and working on one experiment folder. |
 
-## Reproducing a result
+As studies are added, each folder should have a README covering its question, data, method, baseline, evaluation, findings, and limitations. Its run instructions should take you from the required inputs to the reported result. Planned and incomplete work should be marked in its folder.
 
-Start with the README in the relevant experiment folder. Set up its environment, obtain the data through the documented access route, and run the notebooks or scripts in the stated order. Data and model weights may be restricted or too large to keep in Git. The [reproducibility guide](docs/reproducibility.md) lists what each experiment should record so its results can be checked.
+## Working in this repository
 
-## Contributing
+Experiments can use different codebases and dependencies. Keep the files needed to understand and rerun a study in its own folder. When adding a result, include the code that produced it and enough detail to identify the evaluated records and environment.
 
-Use a branch for one coherent change and open a pull request into `main`. The repository is designed for experiments with separate codebases, so contributors need only run the checks relevant to the folder they change. See [CONTRIBUTING.md](CONTRIBUTING.md) for cloning, sparse checkout, branch names, commits, and review.
+Contributions go through a branch and pull request. Once Jira is in use, branches can carry the issue key; the [contributing guide](CONTRIBUTING.md) gives the current naming and review workflow.
