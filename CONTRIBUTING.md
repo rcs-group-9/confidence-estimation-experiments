@@ -52,7 +52,7 @@ No common test suite is required across independent experiments. Add focused tes
 
 ## Experiment record
 
-Follow the [experiment guide](experiments/README.md). Every submitted study should state the question, status, data provenance and access, prediction-time inputs, method, baseline, split, metric, results, limitations, environment, and run order. Record model and dataset versions, random seeds, sample selection, and exclusions. Distinguish exploratory analysis from held-out evaluation. Include null and inconclusive results.
+Follow the [experiment guide](experiments/README.md) and [reproducibility guide](docs/reproducibility.md). Every submitted study should state the question, status, data provenance and access, prediction-time inputs, method, baseline, split, metric, results, limitations, environment, and run order. Record model and dataset versions, random seeds, sample selection, and exclusions. Distinguish exploratory analysis from held-out evaluation. Include null and inconclusive results.
 
 Information reserved for evaluation must not enter the estimate or the tuning of a method on a held-out test set. When comparing scores, use the same records and outcome definition or explain why that was impossible.
 

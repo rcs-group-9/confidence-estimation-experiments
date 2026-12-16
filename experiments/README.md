@@ -15,4 +15,4 @@ An experiment folder should normally contain a `README.md`, the notebooks or scr
 7. **Results and limitations:** exact numbers linked to producing code or saved output, null results, failed runs, possible leakage, and limits of generalization.
 8. **Run instructions:** environment setup, data placement, notebook or command order, hardware needs, and output locations without machine-specific absolute paths.
 
-An experiment is not ready for handover if its data split, prediction-time inputs, or producing notebook cannot be identified. Copy [the README template](../docs/experiment-readme-template.md) to start a new folder.
+An experiment is not ready for handover if its data split, prediction-time inputs, or producing notebook cannot be identified. Copy [the README template](../docs/experiment-readme-template.md) to start a new folder, and use the [reproducibility guide](../docs/reproducibility.md) to check what must be recorded.

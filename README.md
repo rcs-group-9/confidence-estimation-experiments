@@ -16,7 +16,7 @@ The repository overview does not list methods or results. Those belong in the re
 
 ## Reproducing a result
 
-Start with the README in the relevant experiment folder. Set up its environment, obtain the data through the documented access route, and run the notebooks or scripts in the stated order. Data and model weights may be restricted or too large to keep in Git. The experiment README should state which files and outputs are needed to reproduce its reported results.
+Start with the README in the relevant experiment folder. Set up its environment, obtain the data through the documented access route, and run the notebooks or scripts in the stated order. Data and model weights may be restricted or too large to keep in Git. The [reproducibility guide](docs/reproducibility.md) lists what each experiment should record so its results can be checked.
 
 ## Contributing
 

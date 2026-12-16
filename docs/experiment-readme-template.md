@@ -3,6 +3,7 @@
 **Status:** Planned / Running / Completed / Superseded
 
 **Owner:**
+
 **Last verified:**
 
 ## Question
@@ -38,7 +39,11 @@ Discuss dataset coverage, possible confounds, evaluation uncertainty, and any un
 
 ## Reproduction
 
-1. Set up the environment:
-2. Obtain and place the data:
-3. Run notebooks or commands in this order:
-4. Expected outputs and approximate hardware/runtime:
+Follow the [repository reproducibility guide](reproducibility.md). Record the details for this experiment here:
+
+1. Runtime, dependency file, model revision, and required hardware:
+2. Data access, version or permitted checksum, selection rules, and split IDs or reconstruction code:
+3. Notebooks or commands to run from a fresh environment, in order:
+4. Random seeds and known sources of nondeterminism:
+5. Expected output files, sample sizes, and the code that produces each reported result:
+6. Date and scope of the last successful rerun, or the steps that could not be rerun:
