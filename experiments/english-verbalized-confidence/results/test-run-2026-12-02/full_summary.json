@@ -1,0 +1,32 @@
+{
+  "n": 650,
+  "spearman_rho": 0.10560854649472742,
+  "spearman_pvalue": 0.007041877539208715,
+  "dataset_sha256": "fe2b169b6551d406b6c2a02e1209a5d331402c1a45450b44460713912d76774e",
+  "generator": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
+  "embedding_model": "Qwen/Qwen3-Embedding-8B",
+  "temperature": 0.75,
+  "max_new_tokens": 128,
+  "conditioning": "history_only_system_biography_omitted",
+  "confidence_values": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "confidence": "conditional_softmax_over_A_to_E_weighted_mean",
+  "similarity": "cosine_last_token_pooled_normalized_embeddings",
+  "embedding_quantization": "4-bit NF4",
+  "embedding_compute_dtype": "float16",
+  "embedding_max_length": 8192,
+  "seed": "42 + source_index",
+  "analysis_environment": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "bitsandbytes": "0.50.2",
+    "scipy": "1.16.3",
+    "device": "CUDA"
+  }
+}
