@@ -1,6 +1,6 @@
 # Semantic entropy of repeated NRP-X replies
 
-**Status: planned.** This first checkpoint records the question, scoring rule, inputs, and comparison before NLI scoring begins. No semantic entropy scores or findings have been produced for this study yet.
+**Status: input preparation.** The protocol and first notebook checkpoint are complete. No semantic entropy scores or findings have been produced for this study yet.
 
 The [retrieval and sample-agreement study](../nrpx-retrieval-agreement/README.md) asked whether Llama gives similar replies when it answers the same final post more than once. Its agreement score compared reply embeddings, so two replies could count as similar even when they made different claims. Here the question is narrower: **do the three replies express the same meaning, and does consistency of meaning help rank how close the saved reply is to what the person actually wrote?** The three texts are the original saved Llama reply and the two additional replies already generated in that study. This pilot does not generate another reply.
 
@@ -43,7 +43,7 @@ The 200 outcomes have already been examined in earlier NRP-X work. This is conse
 
 ## Inputs and run order
 
-The first notebook checkpoint will validate the inputs and the three-reply entropy calculation. It will stop **before NLI scoring and evaluation**. The three files it needs can be placed in the `input/` directory under a folder in **your own Google Drive**:
+The [preparation notebook](notebooks/01_semantic_entropy.ipynb) validates the inputs and the three-reply entropy calculation. It stops **before NLI scoring and evaluation**. It uses only the Python standard library, so this checkpoint needs no extra packages. Open it in Colab or local Jupyter and place the following files in the `input/` directory under a folder in **your own Google Drive** or a local folder:
 
 | File in your `input/` folder | Committed source | Purpose |
 | --- | --- | --- |
@@ -51,6 +51,6 @@ The first notebook checkpoint will validate the inputs and the three-reply entro
 | `additional_samples.jsonl` | [Two extra replies per row](../nrpx-retrieval-agreement/results/test-run-2026-12-16/additional_samples.jsonl) | The two further generations under the same prediction context. |
 | `heldout_predictions.csv` | [Earlier 200-row comparison](../nrpx-retrieval-agreement/results/test-run-2026-12-16/heldout_predictions.csv) | The fixed comparison indices and earlier control scores; the outcome column is reserved for later evaluation. |
 
-The next commit will add a preparation notebook and dependency file. The notebook will check input fingerprints, row alignment, and the allowed predictor fields before writing a preparation manifest into `runs/<run_id>/` in your own Drive. A later code commit will add NLI inference, resumable score files, and the meaning audit. Only after those scores are frozen will another commit add the comparison code, the actual result files, limitations based on what happened in the run, and a presentation. Each step can be reviewed and committed separately.
+Set `experiment_root` and a fresh `run_id` in the first code cell, then run the notebook in order. In local Jupyter, the default root is `./data/nrpx-semantic-entropy`, which Git ignores. The notebook checks input fingerprints, row alignment, and the allowed predictor fields before writing `runs/<run_id>/preparation_manifest.json`. That file contains no reply text or outcome. The next code commit will add the NLI dependency specification, inference, resumable score files, and the meaning audit. Only after those scores are frozen will another commit add the comparison code, the actual result files, limitations based on what happened in the run, and a presentation. Each step can be reviewed and committed separately.
 
 **Contribution:** Fayiz Rahman is preparing this pilot.
