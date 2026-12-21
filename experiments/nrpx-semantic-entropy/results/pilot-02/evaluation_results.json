@@ -1,0 +1,87 @@
+{
+  "status": "exploratory 200-row outcome comparison complete; human audit withdrawn",
+  "run_id": "pilot-02",
+  "grouping_id": "complete-link-01",
+  "evaluation_id": "qwen-200-01",
+  "n_source_rows_scored": 1000,
+  "n_comparison_rows": 200,
+  "comparison_set": "previously viewed NRP-X 200-row comparison set",
+  "outcome": "saved Qwen cosine similarity of original Llama reply to recorded reply",
+  "comparison_sha256": "48360d15006046a20ba46b082699f9d90d6ef21f58c2d1d48f5cd0ee54e822d5",
+  "preparation_manifest_sha256": "30a1b130fe4e9f3ba8ffa2eef4a4f095a8a2b367f9067a64c679fa712abd5aa6",
+  "scoring_completion_sha256": "4cf102ece565ddcc6f26b68f00639857fba486da990463cc5f2768dd4258c043",
+  "grouping_config_sha256": "cb6ea01359e42e5c886b6e41fb426be6d1dc3c846f1b729c77c373335b9b6989",
+  "grouping_completion_sha256": "1254de4b5c54971b2a0764f45007fee4cb9c628cc82c1b39b4dc43b382307951",
+  "semantic_score_sha256": "209d201cbd0ce4e929bf9d30e4269461746081dcdc4bea5610b8d8ba9c54f1b4",
+  "primary_entailment_threshold": 0.5,
+  "sensitivity_entailment_threshold": 0.8,
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261220,
+    "unit": "comparison source row",
+    "interval": "percentile 95%"
+  },
+  "mean_observed_similarity": 0.5404662089049816,
+  "spearman_rho": {
+    "semantic_confidence": -0.0023292851189239783,
+    "length_control": 0.29504528998489893,
+    "sample_agreement": -0.12416410410260256,
+    "verbalized": -0.09558696136428202,
+    "sensitivity_semantic_confidence": 0.014585239202233874,
+    "saved_cluster_mass": -0.042747314600391696
+  },
+  "spearman_rho_95pct_intervals": {
+    "semantic_confidence": [
+      -0.15565860988247976,
+      0.1532349559646047
+    ],
+    "length_control": [
+      0.1534173702003272,
+      0.425733129325231
+    ],
+    "sample_agreement": [
+      -0.26777861535423214,
+      0.023241394804505187
+    ],
+    "verbalized": [
+      -0.23521083859402273,
+      0.042295325668284645
+    ],
+    "sensitivity_semantic_confidence": [
+      -0.15286551111136465,
+      0.18731470220766222
+    ],
+    "saved_cluster_mass": [
+      -0.1947708777889074,
+      0.11766371369943313
+    ]
+  },
+  "semantic_minus_length_rho": -0.2973745751038229,
+  "semantic_minus_length_rho_95pct_interval": [
+    -0.4957670910805302,
+    -0.08331886661836352
+  ],
+  "primary_score_levels": [
+    {
+      "semantic_confidence": 0.0,
+      "n": 168,
+      "mean_observed_similarity": 0.5406842575896353
+    },
+    {
+      "semantic_confidence": 0.42061983571430506,
+      "n": 27,
+      "mean_observed_similarity": 0.5147934037226217
+    },
+    {
+      "semantic_confidence": 1.0,
+      "n": 5,
+      "mean_observed_similarity": 0.6717729210853577
+    }
+  ],
+  "shortened_context_source_indices": [
+    842
+  ],
+  "shortened_context_indices_in_comparison": [],
+  "human_audit": "withdrawn before labels or outcome comparison; no independent NLI accuracy estimate",
+  "interpretation": "positive added value is not established if the paired interval includes zero"
+}
