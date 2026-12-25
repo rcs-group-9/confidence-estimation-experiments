@@ -17,6 +17,19 @@ Two later additions, both in [Adding the person's history](#adding-the-persons-h
 - **A person-aware model** combines the probe with this person's own writing habits. It reaches +0.508 on Qwen similarity and +0.328 without handles, against +0.430 and +0.289 for the project's earlier signals combined. The lead is established for Qwen similarity only.
 - **A test of Llama's own hidden states.** Once a reply is written, Llama's states rank it no better than those of Qwen2.5 7B, which did not write it.
 
+## Merits and demerits
+
+| Merits | Demerits |
+| --- | --- |
+| **Better ranking on Qwen similarity:** +0.508, against +0.331 for the length control and +0.430 for the earlier signals combined | **Moderate, not strong:** useful for sorting replies, not reliable for judging a single one |
+| **Fairer test:** all 1,000 rows, with inferred users kept apart | **Exploratory:** the same data was examined many times, and the person-aware model was added after the first results |
+| **The person's history helps** when handles are removed | **Its benefit is not established** on Qwen similarity or user match |
+| **The reply-only probe transfers to English** (+0.483) | **Most of its advantage disappears** there without handles, and the person-aware model was not tested on English |
+| **Runs on a laptop:** larger 7B and 8B models ranked finished replies no better | **More complex** than counting words: it needs a language model, training data, and the person's earlier replies |
+| **Reproducible:** a run from a fresh copy gave identical numbers (the optional GPU part was not repeated) | **Tied to one outcome:** trained on Qwen similarity, it does not rank the handle-free score (+0.002) |
+
+The main open question is which similarity score best represents "matches this person". No human ratings were used.
+
 ## Project structure
 
 ```text
