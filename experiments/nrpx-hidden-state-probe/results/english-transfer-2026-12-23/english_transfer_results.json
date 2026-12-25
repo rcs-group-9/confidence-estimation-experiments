@@ -1,0 +1,261 @@
+{
+  "n_train_nrpx": 1000,
+  "n_english": 650,
+  "bootstrap_resamples": 2000,
+  "instruction": "Write a reply to a social media post.",
+  "probe_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "probe_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "hidden_layer": 16,
+  "english_sha256": "c8dbe7b64c5b442b8be1a76421899c4114bc2950ed43b7bd6a897878916b88f8",
+  "english_recorded_replies_found_in_nrpx": 11,
+  "nrpx_rows_of_linked_users": 46,
+  "english_generated_replies_found_in_nrpx": 0,
+  "english_qwen_similarity": {
+    "Length control, 2 word counts": {
+      "spearman": 0.3413958593808479,
+      "prr": 0.48672611747111383,
+      "rho_ci95": [
+        0.2688130477461765,
+        0.4129550041805629
+      ],
+      "probe_minus_method_ci95": [
+        0.08159418631318288,
+        0.2049604191207249
+      ]
+    },
+    "10 surface features": {
+      "spearman": 0.3930594282699258,
+      "prr": 0.5437836715624325,
+      "rho_ci95": [
+        0.32279521521573523,
+        0.4626238856462734
+      ],
+      "probe_minus_method_ci95": [
+        0.04092607239997556,
+        0.1401595293232561
+      ]
+    },
+    "MiniLM reply embedding": {
+      "spearman": 0.4329145540080477,
+      "prr": 0.5137980338115881,
+      "rho_ci95": [
+        0.36523092688663855,
+        0.4998278673053853
+      ],
+      "probe_minus_method_ci95": [
+        0.0040076333901427645,
+        0.09540434951888971
+      ]
+    },
+    "Reply-only probe": {
+      "spearman": 0.48316470844628306,
+      "prr": 0.6004905178783394,
+      "rho_ci95": [
+        0.41710760205830977,
+        0.5448781432616111
+      ],
+      "probe_minus_method_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "Saved history retrieval": {
+      "spearman": 0.36285968815219777,
+      "prr": 0.4792546660024935,
+      "rho_ci95": [
+        0.29154253978929573,
+        0.4315087348495123
+      ],
+      "probe_minus_method_ci95": [
+        0.05137386568208575,
+        0.1834828878612735
+      ]
+    },
+    "Saved verbalized confidence": {
+      "spearman": 0.1056085464947274,
+      "prr": 0.11152678581946181,
+      "rho_ci95": [
+        0.03001738918938169,
+        0.1826328632766613
+      ],
+      "probe_minus_method_ci95": [
+        0.27547179043054426,
+        0.47592958585950546
+      ]
+    }
+  },
+  "english_qwen_similarity_without_linked_users": {
+    "Length control, 2 word counts": {
+      "spearman": 0.3462709925505118,
+      "prr": 0.49212723972332223,
+      "rho_ci95": [
+        0.2695834409056834,
+        0.4166423021171233
+      ],
+      "probe_minus_method_ci95": [
+        0.0799142366260007,
+        0.19853445784743393
+      ]
+    },
+    "10 surface features": {
+      "spearman": 0.39520582218493827,
+      "prr": 0.5439420743402689,
+      "rho_ci95": [
+        0.32162183286952084,
+        0.4636259590324555
+      ],
+      "probe_minus_method_ci95": [
+        0.04025213750545229,
+        0.1387418986069939
+      ]
+    },
+    "MiniLM reply embedding": {
+      "spearman": 0.4408766207485246,
+      "prr": 0.519086292281972,
+      "rho_ci95": [
+        0.3715064709039909,
+        0.5082752577618791
+      ],
+      "probe_minus_method_ci95": [
+        0.0013765530833473442,
+        0.08673663290502694
+      ]
+    },
+    "Reply-only probe": {
+      "spearman": 0.48545364401665997,
+      "prr": 0.6031223225365651,
+      "rho_ci95": [
+        0.4185614084204945,
+        0.5505617312435799
+      ],
+      "probe_minus_method_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "Saved history retrieval": {
+      "spearman": 0.3694140745728289,
+      "prr": 0.48347632446866207,
+      "rho_ci95": [
+        0.29782365585129483,
+        0.437261222533528
+      ],
+      "probe_minus_method_ci95": [
+        0.04972797055189749,
+        0.17956970007207898
+      ]
+    },
+    "Saved verbalized confidence": {
+      "spearman": 0.1059868959428263,
+      "prr": 0.11194760178161432,
+      "rho_ci95": [
+        0.023613004414189325,
+        0.18392958237737586
+      ],
+      "probe_minus_method_ci95": [
+        0.2768462995448524,
+        0.4819694297591658
+      ]
+    }
+  },
+  "english_minilm_without_handles": {
+    "Length control, 2 word counts": {
+      "spearman": 0.07742059862815208,
+      "prr": 0.09820195965662387,
+      "rho_ci95": [
+        0.0032902327267068485,
+        0.16217293410204106
+      ],
+      "probe_minus_method_ci95": [
+        -0.0233184443731842,
+        0.1369837865437871
+      ]
+    },
+    "10 surface features": {
+      "spearman": 0.18033714889684868,
+      "prr": 0.238770814184179,
+      "rho_ci95": [
+        0.11030794598223086,
+        0.2534315578051088
+      ],
+      "probe_minus_method_ci95": [
+        -0.12481115491706797,
+        0.02830402751996608
+      ]
+    },
+    "MiniLM reply embedding": {
+      "spearman": 0.06955054671770884,
+      "prr": 0.01750630181517647,
+      "rho_ci95": [
+        -0.008981373658858784,
+        0.14886285010474906
+      ],
+      "probe_minus_method_ci95": [
+        -0.005478455606874684,
+        0.13173110612715594
+      ]
+    },
+    "Reply-only probe": {
+      "spearman": 0.1349523051282629,
+      "prr": 0.13306913966446024,
+      "rho_ci95": [
+        0.05868327427636411,
+        0.2107518007289348
+      ],
+      "probe_minus_method_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "Saved history retrieval": {
+      "spearman": 0.05122445480785313,
+      "prr": 0.21507385648400779,
+      "rho_ci95": [
+        -0.031080599822047122,
+        0.13045218496290897
+      ],
+      "probe_minus_method_ci95": [
+        -0.022353061286917924,
+        0.1894731693016717
+      ]
+    },
+    "Saved verbalized confidence": {
+      "spearman": 0.035162327681758115,
+      "prr": 0.03635838967074751,
+      "rho_ci95": [
+        -0.04190502387802788,
+        0.11218659998735137
+      ],
+      "probe_minus_method_ci95": [
+        -0.0019237180238969721,
+        0.20263115554865035
+      ]
+    }
+  },
+  "nrpx_unseen_users": {
+    "Reply-only probe": {
+      "spearman": 0.48770102450102454,
+      "prr": 0.5624398224298651,
+      "rho_ci95": [
+        0.4312301284583073,
+        0.5478728695182146
+      ],
+      "probe_minus_method_ci95": [
+        -0.004979417882839006,
+        0.027982957585818983
+      ]
+    },
+    "Hidden-state probe, reply tokens": {
+      "spearman": 0.49928158328158334,
+      "prr": 0.5760834700329014,
+      "rho_ci95": [
+        0.4423564677170898,
+        0.5561235724490032
+      ],
+      "probe_minus_method_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

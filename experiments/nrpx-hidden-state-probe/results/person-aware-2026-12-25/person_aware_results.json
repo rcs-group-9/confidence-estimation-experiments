@@ -1,0 +1,489 @@
+{
+  "n": 1000,
+  "inferred_users": 255,
+  "folds": 5,
+  "seeds": 5,
+  "pca_components": 64,
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 20261225,
+  "large_model_depth": 0.5,
+  "outcomes": {
+    "Qwen similarity": {
+      "Length control": {
+        "spearman": 0.3307118147409598,
+        "prr": 0.3875172828333341,
+        "rho_ci95": [
+          0.26738140691432644,
+          0.39409889304173223
+        ],
+        "person_aware_minus_method_ci95": [
+          0.12669044894870904,
+          0.230043719574101
+        ]
+      },
+      "Length + earlier signals": {
+        "spearman": 0.42978021378021386,
+        "prr": 0.5108887166755438,
+        "rho_ci95": [
+          0.3669010043066794,
+          0.4892945943595186
+        ],
+        "person_aware_minus_method_ci95": [
+          0.037938613356858185,
+          0.1178176485556548
+        ]
+      },
+      "Probe, reply tokens": {
+        "spearman": 0.4992852768852769,
+        "prr": 0.5761118779080614,
+        "rho_ci95": [
+          0.44396723704703206,
+          0.5561713391090418
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.006859363214282162,
+          0.023862017149559663
+        ]
+      },
+      "Length + person signals": {
+        "spearman": 0.3723534171534172,
+        "prr": 0.42862921344978727,
+        "rho_ci95": [
+          0.31187270225960534,
+          0.4355201419071739
+        ],
+        "person_aware_minus_method_ci95": [
+          0.09905635845314993,
+          0.17177338550484994
+        ]
+      },
+      "Person-aware model, wrong person": {
+        "spearman": 0.49685374805374816,
+        "prr": 0.566483381729104,
+        "rho_ci95": [
+          0.4420478403958474,
+          0.5537875383317055
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.0039629963545503135,
+          0.025809768495044284
+        ]
+      },
+      "Person-aware model": {
+        "spearman": 0.5077382533382533,
+        "prr": 0.5808024895096203,
+        "rho_ci95": [
+          0.45398390443825376,
+          0.5634576095191627
+        ],
+        "person_aware_minus_method_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "Person-aware + earlier signals": {
+        "spearman": 0.5129770001770002,
+        "prr": 0.5878842995254844,
+        "rho_ci95": [
+          0.45859591061232957,
+          0.568699442396642
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.01118567574493288,
+          0.0008728043750742217
+        ]
+      },
+      "Writer (Llama 8B), reading the reply": {
+        "spearman": 0.5011885363885364,
+        "prr": 0.5663276803151638,
+        "rho_ci95": [
+          0.4434751020251315,
+          0.5593784506753868
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.015228871731253037,
+          0.028582625910224795
+        ]
+      },
+      "Outsider (Qwen 7B), reading the reply": {
+        "spearman": 0.4974370854370854,
+        "prr": 0.5710298391971136,
+        "rho_ci95": [
+          0.43890693887738197,
+          0.5568737253685896
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.009612046927110847,
+          0.030658739508897484
+        ]
+      },
+      "Writer (Llama 8B), before replying": {
+        "spearman": 0.334778021978022,
+        "prr": 0.407552509837765,
+        "rho_ci95": [
+          0.2720307736456663,
+          0.3948154343879867
+        ],
+        "person_aware_minus_method_ci95": [
+          0.11815494627174036,
+          0.22705212625605206
+        ]
+      },
+      "Outsider (Qwen 7B), before replying": {
+        "spearman": 0.2521518553518554,
+        "prr": 0.3217642427720936,
+        "rho_ci95": [
+          0.1900428359783854,
+          0.3150816486672646
+        ],
+        "person_aware_minus_method_ci95": [
+          0.19275076131434374,
+          0.3176698116331989
+        ]
+      }
+    },
+    "MiniLM similarity without handles": {
+      "Length control": {
+        "spearman": 0.12089859777896775,
+        "prr": 0.11581335927171621,
+        "rho_ci95": [
+          0.045992001331098646,
+          0.191847825181967
+        ],
+        "person_aware_minus_method_ci95": [
+          0.13196433535998625,
+          0.28744129623067877
+        ]
+      },
+      "Length + earlier signals": {
+        "spearman": 0.28867483747483746,
+        "prr": 0.33185382863065055,
+        "rho_ci95": [
+          0.22519443231322195,
+          0.34717319331057056
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.012252592663722667,
+          0.09172620903867744
+        ]
+      },
+      "Probe, reply tokens": {
+        "spearman": 0.24734384414384417,
+        "prr": 0.24198250799646628,
+        "rho_ci95": [
+          0.18440365625692876,
+          0.3060518199199018
+        ],
+        "person_aware_minus_method_ci95": [
+          0.03950882433243393,
+          0.12407879722630734
+        ]
+      },
+      "Length + person signals": {
+        "spearman": 0.28879680319680323,
+        "prr": 0.3343769952502081,
+        "rho_ci95": [
+          0.22177409559151098,
+          0.35371114795862346
+        ],
+        "person_aware_minus_method_ci95": [
+          0.0038501552492789487,
+          0.07395863137672153
+        ]
+      },
+      "Person-aware model, wrong person": {
+        "spearman": 0.24770852930852932,
+        "prr": 0.2494422062455465,
+        "rho_ci95": [
+          0.18596239304404777,
+          0.30657098109422143
+        ],
+        "person_aware_minus_method_ci95": [
+          0.04144022612377307,
+          0.12111331042968616
+        ]
+      },
+      "Person-aware model": {
+        "spearman": 0.3281550017550018,
+        "prr": 0.36897176065469095,
+        "rho_ci95": [
+          0.2654673200284659,
+          0.38602708697449195
+        ],
+        "person_aware_minus_method_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "Person-aware + earlier signals": {
+        "spearman": 0.34094529374529375,
+        "prr": 0.37781738299372847,
+        "rho_ci95": [
+          0.28107929163100354,
+          0.3980668509485673
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.026935950740779632,
+          0.000920452238255499
+        ]
+      },
+      "Writer (Llama 8B), reading the reply": {
+        "spearman": 0.23417235497235503,
+        "prr": 0.22326344550361207,
+        "rho_ci95": [
+          0.1737066508801082,
+          0.29323137946465533
+        ],
+        "person_aware_minus_method_ci95": [
+          0.04822461835473767,
+          0.141311390396365
+        ]
+      },
+      "Outsider (Qwen 7B), reading the reply": {
+        "spearman": 0.23241685881685883,
+        "prr": 0.20104297291483203,
+        "rho_ci95": [
+          0.16830627108495907,
+          0.2925417746352833
+        ],
+        "person_aware_minus_method_ci95": [
+          0.047499470940461336,
+          0.14357649522275637
+        ]
+      },
+      "Writer (Llama 8B), before replying": {
+        "spearman": 0.24104360504360503,
+        "prr": 0.2086774020010461,
+        "rho_ci95": [
+          0.18023461699927304,
+          0.297944127064549
+        ],
+        "person_aware_minus_method_ci95": [
+          0.03235281150783849,
+          0.14334504188433728
+        ]
+      },
+      "Outsider (Qwen 7B), before replying": {
+        "spearman": 0.197800429000429,
+        "prr": 0.1910071536334462,
+        "rho_ci95": [
+          0.132589221853891,
+          0.26088418943939784
+        ],
+        "person_aware_minus_method_ci95": [
+          0.07165636329661275,
+          0.19109342318189174
+        ]
+      }
+    },
+    "User match": {
+      "Length control": {
+        "spearman": 0.06294412392298897,
+        "prr": 0.07892754885929386,
+        "rho_ci95": [
+          -0.003144731768002985,
+          0.12810010480851397
+        ],
+        "person_aware_minus_method_ci95": [
+          0.11694699858236815,
+          0.2530540236388327
+        ]
+      },
+      "Length + earlier signals": {
+        "spearman": 0.15027449434999857,
+        "prr": 0.17505238848707433,
+        "rho_ci95": [
+          0.08815902390256822,
+          0.2087531562314093
+        ],
+        "person_aware_minus_method_ci95": [
+          0.034639958070803785,
+          0.1568360130931445
+        ]
+      },
+      "Probe, reply tokens": {
+        "spearman": 0.22174066013251173,
+        "prr": 0.2636888027941785,
+        "rho_ci95": [
+          0.16461711126557232,
+          0.2777098394383767
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.002792908983139255,
+          0.05146069465061503
+        ]
+      },
+      "Length + person signals": {
+        "spearman": 0.033453085263416324,
+        "prr": 0.07734079092154414,
+        "rho_ci95": [
+          -0.029865965213636495,
+          0.09653959222969863
+        ],
+        "person_aware_minus_method_ci95": [
+          0.14929805700029497,
+          0.27495393000578283
+        ]
+      },
+      "Person-aware model, wrong person": {
+        "spearman": 0.22352300267685013,
+        "prr": 0.253022031957814,
+        "rho_ci95": [
+          0.16577174868683875,
+          0.277078454552562
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.005112496369729466,
+          0.05113255385928843
+        ]
+      },
+      "Person-aware model": {
+        "spearman": 0.24611971288132356,
+        "prr": 0.29366955271895784,
+        "rho_ci95": [
+          0.1877116383630519,
+          0.300873833020178
+        ],
+        "person_aware_minus_method_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "Person-aware + earlier signals": {
+        "spearman": 0.2532551777601607,
+        "prr": 0.3007381466691286,
+        "rho_ci95": [
+          0.19621574801275943,
+          0.3067982773366043
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.016625238611924074,
+          0.0019001743812482072
+        ]
+      },
+      "Writer (Llama 8B), reading the reply": {
+        "spearman": 0.2157847492797535,
+        "prr": 0.25048551557107374,
+        "rho_ci95": [
+          0.15526701819285463,
+          0.2770563198575542
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.0075442369442317424,
+          0.06693165320701289
+        ]
+      },
+      "Outsider (Qwen 7B), reading the reply": {
+        "spearman": 0.21204676232788003,
+        "prr": 0.2363814922941133,
+        "rho_ci95": [
+          0.1531562780925519,
+          0.2686465652334289
+        ],
+        "person_aware_minus_method_ci95": [
+          0.0016442381438483047,
+          0.0672756012525896
+        ]
+      },
+      "Writer (Llama 8B), before replying": {
+        "spearman": 0.20372545957885144,
+        "prr": 0.23071188508221901,
+        "rho_ci95": [
+          0.143497515623606,
+          0.2614195510055445
+        ],
+        "person_aware_minus_method_ci95": [
+          -0.010323594576838733,
+          0.09430870674598638
+        ]
+      },
+      "Outsider (Qwen 7B), before replying": {
+        "spearman": 0.15495735693643967,
+        "prr": 0.18350665223733498,
+        "rho_ci95": [
+          0.09764978332681992,
+          0.21196365380608734
+        ],
+        "person_aware_minus_method_ci95": [
+          0.032519167701005734,
+          0.15168112836771241
+        ]
+      }
+    }
+  },
+  "other_differences_ci95": {
+    "Qwen similarity": {
+      "Length + earlier signals minus length control": [
+        0.05293211534388441,
+        0.14972550135820792
+      ],
+      "Writer minus outsider, reading the reply": [
+        -0.011073108925036,
+        0.019712313052534458
+      ],
+      "Writer minus outsider, before replying": [
+        0.036179312979449645,
+        0.12806821877925806
+      ]
+    },
+    "MiniLM similarity without handles": {
+      "Length + earlier signals minus length control": [
+        0.09165242742269772,
+        0.2443113318167288
+      ],
+      "Writer minus outsider, reading the reply": [
+        -0.028927373902138516,
+        0.03184418147655366
+      ],
+      "Writer minus outsider, before replying": [
+        -0.003386708043402811,
+        0.09144555405552798
+      ]
+    },
+    "User match": {
+      "Length + earlier signals minus length control": [
+        0.022706232310384013,
+        0.1557423998695125
+      ],
+      "Writer minus outsider, reading the reply": [
+        -0.020596602004835544,
+        0.02959907022335231
+      ],
+      "Writer minus outsider, before replying": [
+        0.004206933580950123,
+        0.09416122644802585
+      ]
+    }
+  },
+  "trained_on_one_scored_on_the_other": {
+    "Length control: trained on Qwen similarity, scored on MiniLM similarity without handles": {
+      "spearman": -0.13530844686451693,
+      "rho_ci95": [
+        -0.20866171480162915,
+        -0.05916698009127799
+      ]
+    },
+    "Length control: trained on MiniLM similarity without handles, scored on Qwen similarity": {
+      "spearman": -0.32192049681143564,
+      "rho_ci95": [
+        -0.3818409350894932,
+        -0.26133318571162484
+      ]
+    },
+    "Person-aware model: trained on Qwen similarity, scored on MiniLM similarity without handles": {
+      "spearman": 0.0018778218778218781,
+      "rho_ci95": [
+        -0.06309988459786477,
+        0.07203027023897435
+      ]
+    },
+    "Person-aware model: trained on MiniLM similarity without handles, scored on Qwen similarity": {
+      "spearman": -0.03415424215424216,
+      "rho_ci95": [
+        -0.10906750966286738,
+        0.044003849020273725
+      ]
+    }
+  },
+  "rho_between_the_two_similarity_scores": 0.3897652497652498
+}
